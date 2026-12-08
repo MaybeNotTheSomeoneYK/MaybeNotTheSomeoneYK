@@ -20,3 +20,8 @@ Age: 13 (Born on July 30th 2013)
 - Vocaloid musics
 - Chess
 - Scratch
+
+## Featured Projects
+
+- [MNTSYKScripts](https://github.com/MaybeNotTheSomeoneYK/MNTSYKScripts)
+- [Scriptrs Admin](https://github.com/MaybeNotTheSomeoneYK/ScriptrsAdmin)
