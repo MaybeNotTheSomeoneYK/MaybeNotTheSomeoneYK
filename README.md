@@ -14,6 +14,19 @@ Nationality: Thailand
 
 Age: 13 (Born on July 30th 2013)
 
+Aka(s):
+- Note
+- known
+- unknown
+- known_a
+- unknown_z
+- note.theluaugod
+- TheyCalledMe_Note
+- note5Gggg
+- F4KE_N0TE
+- Scriptr
+- Scriptr's Admin Foundation
+
 ## Current interests
 
 - Roblox Scripting
