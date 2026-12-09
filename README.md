@@ -16,6 +16,7 @@ Age: 13 (Born on July 30th 2013)
 
 Aka(s):
 - Note
+- Thanawat
 - known
 - unknown
 - known_a
